@@ -1,0 +1,8 @@
+{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "com.instalarjuegos65.subwayheroes",
+        "sha256_cert_fingerprints": ["E1:13:41:20:52:63:A6:3A:53:9C:2D:48:95:67:25:9A:98:CC:59:2E:55:52:8B:9A:DE:BD:8F:AF:4A:C5:41:C4"]
+      }
+    }]
